@@ -1,0 +1,37 @@
+{
+  "name": "thrive_iron_deficiency_logreg",
+  "source": "synthetic NHANES-shaped",
+  "target": "ferritin < 15.0 ug/L",
+  "features": [
+    "age",
+    "income_ratio",
+    "dietary_iron_mg",
+    "bmi",
+    "parity",
+    "pregnant",
+    "menstruating",
+    "heavy_periods",
+    "low_meat_diet"
+  ],
+  "weights": {
+    "age": -0.018964890346773927,
+    "income_ratio": -0.19641815516147357,
+    "dietary_iron_mg": -0.051535590614897174,
+    "bmi": -0.0010377742165214084,
+    "parity": 0.16874915007332503,
+    "pregnant": 0.6242022096011866,
+    "menstruating": 0.46872874875213777,
+    "heavy_periods": 1.33851416330463,
+    "low_meat_diet": 0.6894683263359416
+  },
+  "bias": 0.4798052522180193,
+  "threshold": 0.33292015931356594,
+  "metrics": {
+    "roc_auc": 0.7338333771008403,
+    "pr_auc": 0.565788856076753,
+    "brier": 0.20593107687604995,
+    "prevalence": 0.31722222222222224,
+    "n_total": 9000
+  },
+  "predict": "p = 1 / (1 + exp(-(bias + sum(w_f * x_f))))"
+}

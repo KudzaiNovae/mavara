@@ -1,0 +1,11 @@
+/* Minimal utility classes used by App.jsx. Swap for full Tailwind if preferred. */
+*{box-sizing:border-box}
+.flex{display:flex}
+.items-center{align-items:center}
+.items-start{align-items:flex-start}
+.justify-between{justify-content:space-between}
+.justify-center{justify-content:center}
+.w-full{width:100%}
+.text-left{text-align:left}
+.flex-1{flex:1 1 0%}
+button{font-family:inherit}
